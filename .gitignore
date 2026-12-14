@@ -1,0 +1,25 @@
+# Game files and anything built from them: never committed.
+*.scr
+*.dat
+*.se
+*.vc
+*.mid
+*.mpg
+*.EXE
+*.exe
+*.sav
+/en/
+correctif/
+extrait/
+# Third-party resources you provide (sound banks, fonts other than Arimo).
+*.sf2
+*.ttc
+ref/
+# Local work: decompiler projects and outputs, screenshots, reviews.
+ghidra/projet/
+ghidra/sortie/
+captures/
+relecture/
+# Build outputs.
+__pycache__/
+moteur/target/
