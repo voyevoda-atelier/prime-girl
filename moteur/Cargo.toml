@@ -1,0 +1,37 @@
+[package]
+name = "prime-girl"
+version = "0.1.0"
+edition = "2024"
+description = "Moteur réécrit pour PRIME GIRL (Falstaff / TRIFACT, 2001) : lit les fichiers d'origine du joueur"
+license = "MIT"
+publish = false
+
+[lib]
+name = "prime_girl"
+path = "src/lib.rs"
+
+[[bin]]
+name = "prime-girl"
+path = "src/main.rs"
+
+[features]
+default = ["fenetre"]
+# Fenêtre, son et entrées par SDL3. Sans cette option, seul le mode
+# « sans fenêtre » (--sans-fenetre) est disponible.
+fenetre = ["dep:sdl3-sys"]
+
+[dependencies]
+ab_glyph = "0.2.33"
+encoding_rs = "0.8.44"
+png = "0.18.1"
+sdl3-sys = { version = "0.7.4", optional = true, features = ["use-pkg-config"] }
+symphonia = { version = "0.6.1", default-features = false, features = ["mp2", "mp3"] }
+rustysynth = "1.3.8"
+plmpeg = "0.1.0"
+
+[profile.dev]
+# Le décodage PNG et MP3 est trop lent sans optimisation.
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
