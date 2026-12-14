@@ -1,0 +1,355 @@
+{"id": "007dc_00001", "speaker": "Takuya", "en": "If you don't mind... would you like to talk?"}
+{"id": "00819_00002", "speaker": "Woman on the Left", "en": "Huh...? You mean me?"}
+{"id": "00850_00003", "speaker": "Woman on the Left", "en": "Um..."}
+{"id": "0087f_00004", "speaker": "Woman on the Left", "en": "Yes, I'd like that."}
+{"id": "008d4_00005", "speaker": "Kiriko", "en": "I'm Kiriko Nanase. It's nice to meet you."}
+{"id": "00914_00006", "speaker": "Takuya", "en": "I'm Takuya Minagawa. I work at an office nearby... just your average salaryman, really."}
+{"id": "00985_00007", "speaker": "Kiriko", "en": "<What kind of work> do you do? I'm <still a student>... so I don't know much about the working world."}
+{"id": "009f4_00008", "speaker": "Takuya", "en": "I'm a programmer. I don't make things of my own choosing, though. I build what clients ask for."}
+{"id": "00a7b_00009", "speaker": "Kiriko", "en": "Is that different from being a systems engineer?"}
+{"id": "00ab9_00010", "speaker": "Takuya", "en": "I'd be their subcontractor... I guess?"}
+{"id": "00afe_00011", "speaker": "Kiriko", "en": "That sounds hard..."}
+{"id": "00b27_00012", "speaker": "Takuya", "en": "Nothing to worry about. Student or working adult, giving it your all is the same either way."}
+{"id": "00b9a_00013", "speaker": "Kiriko", "en": "You're a very earnest person, aren't you?"}
+{"id": "00bcd_00014", "speaker": "Takuya", "en": "Is that a bad thing?"}
+{"id": "00bff_00015", "speaker": "Kiriko", "en": "Oh, not at all! I think it's wonderful. Really."}
+{"id": "00c5f_00016", "speaker": "Kiriko", "en": "Actually, I'm planning to <take a part-time job> starting tomorrow. <Someone I know set me up> with it, so..."}
+{"id": "00cd9_00017", "speaker": "Takuya", "en": "A part-time job... you've never had one? That's pretty rare these days."}
+{"id": "00d39_00018", "speaker": "Kiriko", "en": "Maybe I was raised a little spoiled... Besides, it seems I'm just not someone who spends much money."}
+{"id": "00dab_00019", "speaker": "Takuya", "en": "Nice to know there are still kind people out there... in this economy."}
+{"id": "00df4_00020", "speaker": "Kiriko", "en": "I don't know the person very well myself, but apparently they were close with my father years ago..."}
+{"id": "00e60_00021", "speaker": "Takuya", "en": "Hmm. So, do you have any hobbies?"}
+{"id": "00e96_00022", "speaker": "Kiriko", "en": "Once I start something, I <get completely absorbed>. So I try not to throw myself into <too many things>."}
+{"id": "00f10_00023", "speaker": "Takuya", "en": "So you can't rest until you've mastered it?"}
+{"id": "00f5b_00024", "speaker": "Kiriko", "en": "I might be a bit like that... I should probably learn to relax more, though."}
+{"id": "00fbb_00025", "speaker": "Takuya", "en": "Being able to work that hard is a good thing."}
+{"id": "00fee_00026", "speaker": "Takuya", "en": "So you're interested in lots of things?"}
+{"id": "01029_00027", "speaker": "Kiriko", "en": "I suppose I am pretty curious by nature."}
+{"id": "01070_00028", "speaker": "Kiriko", "en": "I hope I can get absorbed in my new job tomorrow, too..."}
+{"id": "010b4_00029", "speaker": "Takuya", "en": "Hope it's a good workplace. Nice atmosphere and all."}
+{"id": "010fa_00030", "speaker": "Takuya", "en": "Is your father some big shot at a company... or something?"}
+{"id": "01139_00031", "speaker": "Kiriko", "en": "Oh, not at all... he was just <self-employed>. <This job> came through an acquaintance of <my late father>..."}
+{"id": "011be_00032", "speaker": "Takuya", "en": "Our boss quit corporate life to start her own firm... Running a company must be tough in all sorts of ways."}
+{"id": "01228_00033", "speaker": "Kiriko", "en": "Oh, he didn't start a company or anything. How should I put it... he did freelance writing."}
+{"id": "01286_00034", "speaker": "Takuya", "en": "Oh, I see..."}
+{"id": "012a5_00035", "speaker": "Takuya", "en": "So what's this part-time job about? Fashion modeling?"}
+{"id": "0130e_00036", "speaker": "Kiriko", "en": "Oh, no... just ordinary office work. I was told I'd be organizing data on a computer."}
+{"id": "01375_00037", "speaker": "Takuya", "en": "Hmm... cute as you are, you should be doing something in the spotlight."}
+{"id": "013d7_00038", "speaker": "Kiriko", "en": "Oh, no, I..."}
+{"id": "013f8_00039", "speaker": "Takuya", "en": "He passed away... I'm sorry."}
+{"id": "01434_00040", "speaker": "Kiriko", "en": "It's all right... it's been years now."}
+{"id": "01475_00041", "speaker": "Kiriko", "en": "This isn't much of a Christmas Eve topic, is it? Anyway, that's why I'm starting a part-time job tomorrow."}
+{"id": "014ec_00042", "speaker": "Takuya", "en": "It'll be good real-world experience. Good luck."}
+{"id": "01537_00043", "speaker": "Kiriko", "en": "I will."}
+{"id": "01560_00044", "speaker": "Kiriko", "en": "Minagawa-san, do you... like your current job?"}
+{"id": "01597_00045", "speaker": "Takuya", "en": "I do. I guess, in the end, it's that I like the place I work."}
+{"id": "015e9_00046", "speaker": "Kiriko", "en": "Must be nice, Minagawa-san... With <a wonderful workplace>, <work must be fun too>."}
+{"id": "01658_00047", "speaker": "Takuya", "en": "Of course, there are all kinds of \"wonderful,\" though."}
+{"id": "016a1_00048", "speaker": "Kiriko", "en": "I suppose that's how it is."}
+{"id": "016ce_00049", "speaker": "Takuya", "en": "Like, say, \"a workplace with Nanase-san in it.\""}
+{"id": "01713_00050", "speaker": "Kiriko", "en": "Huh..."}
+{"id": "01741_00051", "speaker": "Kiriko", "en": "So you say lines like that too. Careful, careful... I mustn't let myself get taken in."}
+{"id": "017ba_00052", "speaker": "Takuya", "en": "It's what you do every day, after all. Having fun matters more than anything."}
+{"id": "01815_00053", "speaker": "Kiriko", "en": "That's... a wonderful way to be."}
+{"id": "01850_00054", "speaker": "Kiriko", "en": "I'm really glad I got to meet you today, Minagawa-san."}
+{"id": "0189d_00055", "speaker": "Kiriko", "en": "To tell the truth, I was nervous about starting work tomorrow. I kept thinking, what if I can't do it?"}
+{"id": "0191c_00056", "speaker": "Kiriko", "en": "I feel a lot better now."}
+{"id": "01945_00057", "speaker": "Takuya", "en": "Glad to hear it. I hope the job goes well."}
+{"id": "01993_00058", "speaker": "Kiriko", "en": "Thank you."}
+{"id": "019e2_00059", "speaker": "Kiriko", "en": "...Well, I'll go back to my seat now."}
+{"id": "01a15_00060", "speaker": "Takuya", "en": "This was fun, Nanase-san."}
+{"id": "01a50_00061", "speaker": "Kiriko", "en": "I enjoyed it too... Well, then."}
+{"id": "07339_00336", "speaker": "Takuya", "en": "Ryo-san... would you like to talk?"}
+{"id": "0737a_00337", "speaker": "Ryo", "en": "Oh... you're Enomoto-kun's friend, aren't you? Sure."}
+{"id": "073af_00338", "speaker": "Takuya", "en": "Hm...? Come to think of it, where's Tadasuke?"}
+{"id": "073f3_00339", "speaker": "Ryo", "en": "Enomoto-kun? He said he was nervous and went to the restroom."}
+{"id": "07437_00340", "speaker": "Takuya", "en": "(What is he doing... Tadasuke...)"}
+{"id": "07492_00341", "speaker": "Ryo", "en": "Let me introduce myself properly. I'm Ryo Izaya. And drop the \"-san,\" okay?"}
+{"id": "074e0_00342", "speaker": "Takuya", "en": "Not a fan of formality, huh?"}
+{"id": "0751b_00343", "speaker": "Ryo", "en": "We <met at a bar>, so why not just be friends? I'd rather talk <on easy terms>."}
+{"id": "07597_00344", "speaker": "Takuya", "en": "A woman like you, single on Christmas Eve... Makes me think the world's not so bad after all."}
+{"id": "07607_00345", "speaker": "Ryo", "en": "Let's just say... it's complicated. What about you, Takuya? No girlfriend with you tonight?"}
+{"id": "0765d_00346", "speaker": "Takuya", "en": "My situation's simple: I'm swamped every single day... so, no girlfriend."}
+{"id": "076c0_00347", "speaker": "Ryo", "en": "Hmm?"}
+{"id": "076e1_00348", "speaker": "Takuya", "en": "I like that attitude."}
+{"id": "07722_00349", "speaker": "Ryo", "en": "Then can I call you \"Takuya,\" too?"}
+{"id": "07757_00350", "speaker": "Takuya", "en": "Sure, go ahead. Wait, how do you know my name?"}
+{"id": "077a9_00351", "speaker": "Ryo", "en": "Enomoto-kun's been talking about nothing but you this whole time."}
+{"id": "077f7_00352", "speaker": "Ryo", "en": "He's so earnest... or rather, uptight as hell. First names are \"too soon,\" so it's Enomoto-kun and Izaya-san."}
+{"id": "0789c_00353", "speaker": "Ryo", "en": "By the way, Takuya, are you a student like Enomoto-kun? ...No, you're not. You've got a working man's face."}
+{"id": "078f5_00354", "speaker": "Takuya", "en": "Oh? What kind of face?"}
+{"id": "07928_00355", "speaker": "Ryo", "en": "The face of <a man I used to love>. If I were still <my schoolgirl self>, I might fall for you at first sight... or not?"}
+{"id": "0799c_00356", "speaker": "Takuya", "en": "So you two broke up?"}
+{"id": "079d5_00357", "speaker": "Ryo", "en": "Huh? ...Well, if we'd stayed together, I'd be in a hotel room right now, wouldn't I?"}
+{"id": "07a21_00358", "speaker": "Takuya", "en": "You must have been popular back in school."}
+{"id": "07a62_00359", "speaker": "Ryo", "en": "I'm still popular... Not that I'm all that interested in romance."}
+{"id": "07aae_00360", "speaker": "Takuya", "en": "What a waste... and you're such a knockout."}
+{"id": "07afa_00361", "speaker": "Ryo", "en": "To make up for it, I'm rotten on the inside."}
+{"id": "07b47_00362", "speaker": "Ryo", "en": "So... where do you work, Takuya?"}
+{"id": "07b76_00363", "speaker": "Takuya", "en": "At a programming outfit called Office ASH. We do subcontract work, pretty much exclusively."}
+{"id": "07bed_00364", "speaker": "Ryo", "en": "Office ASH..."}
+{"id": "07c24_00365", "speaker": "Ryo", "en": "What!? Takuya, you're with ASH?"}
+{"id": "07c73_00366", "speaker": "Ryo", "en": "I work at TTL. I've probably answered your calls before."}
+{"id": "07ccc_00367", "speaker": "Takuya", "en": "TTL!? That's the company we subcontract for... So you're one of the elite?"}
+{"id": "07d22_00368", "speaker": "Ryo", "en": "Oh, stop... I couldn't care less about <being elite>. More importantly, <ASH's boss> is a woman, right?"}
+{"id": "07d9c_00369", "speaker": "Takuya", "en": "Why not...? It's something to be proud of."}
+{"id": "07de7_00370", "speaker": "Ryo", "en": "Then do you want to work at TTL, Takuya?"}
+{"id": "07e1c_00371", "speaker": "Takuya", "en": "Well... that's..."}
+{"id": "07e4b_00372", "speaker": "Ryo", "en": "Thought so... You ASH people are awfully independent. Is that your boss's influence?"}
+{"id": "07eb8_00373", "speaker": "Takuya", "en": "Rumor has it she was quite the wild office worker back in the day..."}
+{"id": "07f0a_00374", "speaker": "Ryo", "en": "I heard that's true. She used to work for TTL's parent company."}
+{"id": "07f58_00375", "speaker": "Takuya", "en": "You sure know a lot..."}
+{"id": "07f8f_00376", "speaker": "Ryo", "en": "Oh, she's pretty famous at our place, you know? They say she's one boss you can trust."}
+{"id": "07fdb_00377", "speaker": "Takuya", "en": "Yeah... I bet she's been through a lot."}
+{"id": "08022_00378", "speaker": "Ryo", "en": "You're her right-hand man, aren't you? Though I'm more interested in Takuya Minagawa himself."}
+{"id": "08080_00379", "speaker": "Takuya", "en": "I'm just an employee. An employee."}
+{"id": "080c1_00380", "speaker": "Ryo", "en": "Fufu... So modest, so modest."}
+{"id": "08106_00381", "speaker": "Ryo", "en": "I'm glad I came to \"maya\" tonight. I got to know ASH's \"Minagawa-san,\" too, didn't I?"}
+{"id": "08175_00382", "speaker": "Takuya", "en": "Me, I'm happy just getting to talk with a beauty like you."}
+{"id": "081c0_00383", "speaker": "Ryo", "en": "Oh, sorry. <ASH and TTL don't matter>, right? Just a lonely <man and woman> who met... something like that?"}
+{"id": "08246_00384", "speaker": "Takuya", "en": "Once company pecking order gets involved, I'm always the one on the bottom..."}
+{"id": "082a3_00385", "speaker": "Ryo", "en": "Oh, how convenient. I've got a bit of a sadistic streak."}
+{"id": "082eb_00386", "speaker": "Takuya", "en": "I just hope it turns into a burning romance..."}
+{"id": "0833b_00387", "speaker": "Ryo", "en": "I wonder about that."}
+{"id": "08396_00388", "speaker": "Ryo", "en": "Oh... Enomoto-kun's back."}
+{"id": "083c3_00389", "speaker": "Takuya", "en": "Well, I'll be going. Be nice to Tadasuke for me."}
+{"id": "08411_00390", "speaker": "Ryo", "en": "Ufufu... See you later, then."}
+{"id": "0bc08_00557", "speaker": "Takuya", "en": "Good evening. How about it... would you care to talk for a while?"}
+{"id": "0bc5a_00558", "speaker": "Man in the Middle", "en": "I'd like that. Let's have a drink."}
+{"id": "0bc89_00559", "speaker": "Takuya", "en": "(Hm, haven't I met him somewhere before...?)"}
+{"id": "0bce4_00560", "speaker": "Takuya", "en": "I'm Takuya Minagawa. I work at a programming office."}
+{"id": "0bd2c_00561", "speaker": "Kei", "en": "I'm <Kei Kamine>. Nice to meet you. I work at <a repair shop near the harbor>."}
+{"id": "0bd83_00562", "speaker": "Takuya", "en": "That's an unusual family name. How do you write \"Kamine\"?"}
+{"id": "0bddb_00563", "speaker": "Kei", "en": "It's written \"peak of the gods\"... I don't quite live up to it, do I?"}
+{"id": "0be11_00564", "speaker": "Takuya", "en": "No, not at all... I think it's a cool name."}
+{"id": "0be42_00565", "speaker": "Takuya", "en": "Do you service boats?"}
+{"id": "0be73_00566", "speaker": "Kei", "en": "No... cars. There are lots of used car lots around there, so the shop set up nearby to work with them."}
+{"id": "0bee4_00567", "speaker": "Kei", "en": "Minagawa-san, haven't we <crossed paths> now and then? You know... mornings, <on the street south of the station>."}
+{"id": "0bf50_00568", "speaker": "Takuya", "en": "I had the same feeling, actually..."}
+{"id": "0bf9c_00569", "speaker": "Kei", "en": "I thought so. We have met, haven't we? A few times."}
+{"id": "0bfd4_00570", "speaker": "Takuya", "en": "My office is around there, that's true. So... we must have passed each other on my commute?"}
+{"id": "0c040_00571", "speaker": "Kei", "en": "I go for walks to the park in the morning. I pass through that neighborhood a lot."}
+{"id": "0c096_00572", "speaker": "Takuya", "en": "Still, I'm surprised you remembered me. We only pass each other now and then..."}
+{"id": "0c0ec_00573", "speaker": "Kei", "en": "You remind me of <an old school friend>. Maybe that's why I almost <said hello>? But it couldn't be him, so I didn't."}
+{"id": "0c186_00574", "speaker": "Takuya", "en": "They say everyone has three lookalikes out there in the world, after all."}
+{"id": "0c1d4_00575", "speaker": "Kei", "en": "Ah, no... looking again, you don't really look that alike. Let's see... it's more the atmosphere, or the aura."}
+{"id": "0c255_00576", "speaker": "Takuya", "en": "You should have just spoken to me."}
+{"id": "0c291_00577", "speaker": "Kei", "en": "Hahaha... and what would I say? \"You look like a friend of mine,\" out of the blue? You'd think me odd."}
+{"id": "0c2f2_00578", "speaker": "Takuya", "en": "That's true, I suppose."}
+{"id": "0c35b_00579", "speaker": "Maya-san", "en": "Ufufu... why are you two being so stiff? Just talk like you normally do. That stuff doesn't suit you."}
+{"id": "0c3cc_00580", "speaker": "Takuya", "en": "We just... ended up being polite, somehow."}
+{"id": "0c3fd_00581", "speaker": "Takuya", "en": "Okay then... let's start over. I'm Takuya Minagawa. Feel free to call me by my first name."}
+{"id": "0c464_00582", "speaker": "Kei", "en": "I'm Kei Kamine. Kei's fine. Funny... I really do feel like we're old buddies."}
+{"id": "0c4d1_00583", "speaker": "Kei", "en": "Well, see you later."}
+{"id": "0c4f0_00584", "speaker": "Takuya", "en": "Yeah."}
+{"id": "0c525_00585", "speaker": "Maya-san", "en": "Well? He's quite the looker, isn't he?"}
+{"id": "0c571_00586", "speaker": "Maya-san", "en": "Out of all my regulars, he and you, Takuya-kun, are my two finest men."}
+{"id": "0c5c3_00587", "speaker": "Takuya", "en": "Maya-san... have you got your eye on Kei?"}
+{"id": "0c604_00588", "speaker": "Maya-san", "en": "Huh? Oh, you... I'm speaking in general. In general."}
+{"id": "1762e_01139", "speaker": "Tadasuke", "en": "Aren't you done with work yet, Takuya...?"}
+{"id": "17677_01140", "speaker": "Takuya", "en": "Unlike you students, some of us are busy. I just have to get to \"maya,\" right?"}
+{"id": "176d3_01141", "speaker": "Tadasuke", "en": "I'll be waiting! Every second counts!"}
+{"id": "1771f_01142", "speaker": "Takuya", "en": "(Same as ever... Tadasuke.)"}
+{"id": "1775c_01143", "speaker": "Gamo-san", "en": "Haah... You're a cruel one, Taku-chan, keeping a lady waiting on Christmas Eve. ...Ah, looks like snow soon, huh?"}
+{"id": "177e1_01144", "speaker": "Boss", "en": "Ufufu... It's about time you showed some gumption on that front, too."}
+{"id": "17825_01145", "speaker": "Takuya", "en": "If it were really a date, I'd be bragging. Well... Boss, Gamo-san, I'm heading out!"}
+{"id": "1788d_01146", "speaker": "Boss", "en": "Thanks for coming in on your day off. I'll add a little something to your pay."}
+{"id": "178cd_01147", "speaker": "Takuya", "en": "Hey, thanks!"}
+{"id": "178fe_01148", "speaker": "Gamo-san", "en": "Good work today, Taku-chan."}
+{"id": "1796e_01149", "speaker": "Takuya", "en": "(Here comes the snow...)"}
+{"id": "17991_01150", "speaker": "Takuya", "en": "(Really... what a perfect Christmas Eve.)"}
+{"id": "179e6_01151", "speaker": "Takuya", "en": "(Sure is crowded in front of the station... Well, it is Christmas Eve.)"}
+{"id": "17a2a_01152", "speaker": "Takuya", "en": "(Okay... better hurry to \"maya.\")"}
+{"id": "17a74_01153", "speaker": "Takuya", "en": "(Here it is, here it is...)"}
+{"id": "17ab0_01154", "speaker": "Takuya", "en": "(What now... Tadasuke?)"}
+{"id": "17af4_01155", "speaker": "Tadasuke", "en": "Takuya! Where are you!?"}
+{"id": "17b15_01156", "speaker": "Takuya", "en": "I'm right outside the bar!"}
+{"id": "17bcf_01157", "speaker": "Maya-san", "en": "Welcome! ...Ohh, it's just you, Takuya-kun. Alone? ...Ah, meeting someone? Tadasuke-kun, right?"}
+{"id": "17c31_01158", "speaker": "Takuya", "en": "It's pathetic... Christmas Eve, and I'm stuck with Tadasuke."}
+{"id": "17c85_01159", "speaker": "Maya-san", "en": "To me, he's a valued customer. What'll you have? I've got a special Christmas cocktail ready..."}
+{"id": "17cec_01160", "speaker": "Takuya", "en": "Oh, that, please."}
+{"id": "17d1b_01161", "speaker": "Maya-san", "en": "Okaaay... coming right up."}
+{"id": "17d64_01162", "speaker": "Takuya", "en": "...So? What is it, Tadasuke?"}
+{"id": "17d9c_01163", "speaker": "Tadasuke", "en": "I've finally... found an angel."}
+{"id": "17dc9_01164", "speaker": "Takuya", "en": "......I'm going home."}
+{"id": "17df6_01165", "speaker": "Tadasuke", "en": "Whoa!! Wait!! I put that badly!!"}
+{"id": "17e3e_01166", "speaker": "Tadasuke", "en": "The truth is... it was love at first sight. What should I do?"}
+{"id": "17e7e_01167", "speaker": "Takuya", "en": "A girl from your college?"}
+{"id": "17eaf_01168", "speaker": "Tadasuke", "en": "No... a total stranger. I was following her, and what do you know, she walked right into my usual bar..."}
+{"id": "17f0e_01169", "speaker": "Takuya", "en": "That's flat-out stalking!"}
+{"id": "17f49_01170", "speaker": "Tadasuke", "en": "...Keep it down!! Takuya!!"}
+{"id": "17f74_01171", "speaker": "Takuya", "en": "That girl? ...The one sitting over there?"}
+{"id": "17fb9_01172", "speaker": "Tadasuke", "en": "I think she's an office worker somewhere... I see her near the university almost every morning."}
+{"id": "18007_01173", "speaker": "", "en": "(What should I do...?)\n<All right! I'll go ask her for you!!>\n<You've got to get to know her somehow.>"}
+{"id": "1808c_01174", "speaker": "Tadasuke", "en": "H-hey!! Don't jump the gun, Takuya!!"}
+{"id": "180c0_01175", "speaker": "Takuya", "en": "What?"}
+{"id": "18105_01176", "speaker": "Maya-san", "en": "Okay, okay, settle down, you two. Here's your special Christmas cocktail. ...It's a bit sweet, but that's fine, right?"}
+{"id": "1818a_01177", "speaker": "Maya-san", "en": "...If you want to talk to Ryo-chan, just go sit next to her. She's easygoing, you know."}
+{"id": "18202_01178", "speaker": "Tadasuke", "en": "So her name's Ryo..."}
+{"id": "18229_01179", "speaker": "Takuya", "en": "See, Tadasuke? You've got Maya-san's seal of approval."}
+{"id": "1828f_01180", "speaker": "Maya-san", "en": "Here, your special Christmas cocktail... Sorry for the wait."}
+{"id": "182d8_01181", "speaker": "Takuya", "en": "Hey, Maya-san. That girl... what's her name?"}
+{"id": "18324_01182", "speaker": "Maya-san", "en": "That's Ryo-chan. Ahh... Tadasuke-kun, so you are smitten after all?"}
+{"id": "18393_01183", "speaker": "Tadasuke", "en": "...You could tell?"}
+{"id": "183c6_01184", "speaker": "Maya-san", "en": "Well... come on. Before Takuya-kun came, it was peek... peek... peek-peek! You seemed a bit creepy, you know?"}
+{"id": "1844f_01185", "speaker": "Maya-san", "en": "Why not try talking to her? She's not as standoffish as she looks."}
+{"id": "184ab_01186", "speaker": "Tadasuke", "en": "...All right, here I go!!"}
+{"id": "184e4_01187", "speaker": "Maya-san", "en": "That's the spirit. Go get her."}
+{"id": "18541_01188", "speaker": "Maya-san", "en": "You came all this way, and now you've been left all alone, Takuya-kun."}
+{"id": "1858b_01189", "speaker": "Takuya", "en": "If you'd keep me company, Maya-san..."}
+{"id": "185d2_01190", "speaker": "Maya-san", "en": "Too ba-ad. I'm working, so I can't belong to just one person."}
+{"id": "18630_01191", "speaker": "Maya-san", "en": "Why not try chatting with the other customers? They're all nice people, just like you."}
+{"id": "1868e_01192", "speaker": "", "en": "(What should I do...?)\n<Like me? They must be great, then.>\n<Come to think of it, everyone's alone...>\n<Still, I'd rather it be you, Maya-san.>"}
+{"id": "18745_01193", "speaker": "Maya-san", "en": "Well, nobody here is quite that shameless."}
+{"id": "1879f_01194", "speaker": "Maya-san", "en": "They're all alone. ...Oh, didn't you know? Couples don't come to my bar."}
+{"id": "187fc_01195", "speaker": "Takuya", "en": "Why not?"}
+{"id": "18829_01196", "speaker": "Maya-san", "en": "Because the love hotel district is on the other side of the station."}
+{"id": "18872_01197", "speaker": "Maya-san", "en": "Keep coming on strong like that, and maybe someday I'll let you win me over?"}
+{"id": "188c2_01198", "speaker": "Takuya", "en": "Just don't say \"in thirty years.\""}
+{"id": "188ff_01199", "speaker": "Maya-san", "en": "Caught me... Then again, by then you'd be the one saying no."}
+{"id": "18948_01200", "speaker": "Maya-san", "en": "Relax and enjoy your little slice of Christmas Eve."}
+{"id": "189a6_01201", "speaker": "Takuya", "en": "(Now... who should I talk to?)"}
+{"id": "189d5_01202", "speaker": "", "en": "(What should I do...?)\n<The woman on the left.>\n<The man in the middle.>\n<The woman on the right.>"}
+{"id": "18aa0_01203", "speaker": "Takuya", "en": "(No point talking to the same person again...)"}
+{"id": "18c62_01204", "speaker": "Woman on the Left", "en": "Good evening. Um... if you don't mind, would you like to join everyone?"}
+{"id": "18cc9_01205", "speaker": "Kiriko", "en": "I'm Kiriko Nanase. This is my first time at this bar. It's nice to meet you."}
+{"id": "18d24_01206", "speaker": "Takuya", "en": "Relax, relax. We're all meeting for the first time, so let's just have fun."}
+{"id": "18d80_01207", "speaker": "Kiriko", "en": "Yes, you're right! Um... and your name is...?"}
+{"id": "18db6_01208", "speaker": "Takuya", "en": "I'm Takuya Minagawa. I'm a salaryman at a little office nearby... nice to meet you."}
+{"id": "18e0c_01209", "speaker": "Takuya", "en": "...Are you here by yourself tonight?"}
+{"id": "18e43_01210", "speaker": "Kiriko", "en": "Yes... It just looked like a wonderful place."}
+{"id": "18e84_01211", "speaker": "Kiriko", "en": "I go to a junior college, but starting tomorrow, I'm working as a trainee. So I came for a little... pick-me-up."}
+{"id": "18f1a_01212", "speaker": "Woman on the Right", "en": "Good evening. You're Enomoto-kun's friend... right? If you like, why not come drink with everyone in the booth?"}
+{"id": "18f9b_01213", "speaker": "Ryo", "en": "I'm Ryo Izaya. I work at a company nearby called TTL."}
+{"id": "18fe9_01214", "speaker": "Takuya", "en": "TTL!? I do subcontract work for TTL too... at an office called ASH."}
+{"id": "19056_01215", "speaker": "Ryo", "en": "ASH!? ...That ASH? ...With that wonderful boss?"}
+{"id": "190b6_01216", "speaker": "Takuya", "en": "Yes, yes! That's the one! Huh... so you know my boss."}
+{"id": "1910a_01217", "speaker": "Ryo", "en": "Fufufu... She's famous for being young and beautiful, isn't she? Oh... shall we talk over there?"}
+{"id": "19182_01218", "speaker": "Man in the Middle", "en": "Good evening. Would you like to come drink with us over there? In that booth."}
+{"id": "191d3_01219", "speaker": "Takuya", "en": "Huh...? You're... I've seen you somewhere."}
+{"id": "19215_01220", "speaker": "Man in the Middle", "en": "I thought so. We sometimes pass each other in front of the shop where I work, don't we?"}
+{"id": "1926f_01221", "speaker": "Kei", "en": "I'm Kei Kamine. Just plain \"Kei\" is fine. That's what everyone calls me at work."}
+{"id": "192c6_01222", "speaker": "Takuya", "en": "I'm Takuya Minagawa... \"Takuya\" is fine."}
+{"id": "19309_01223", "speaker": "Kei", "en": "I think we'll get along. I've always wanted to drink with people from all kinds of jobs."}
+{"id": "19384_01224", "speaker": "Maya-san", "en": "Here you gooo... drink as much as you like. It's on the house."}
+{"id": "193c8_01225", "speaker": "Takuya", "en": "Are you sure, Maya-san?"}
+{"id": "19413_01226", "speaker": "Maya-san", "en": "Ufu... It's Christmas Eve, after all. A toast to new friends, right?"}
+{"id": "1947d_01227", "speaker": "Maya-san", "en": "Looks like no more customers are coming, so I closed up shop. From here on, it's a private party."}
+{"id": "19502_01228", "speaker": "Kiriko", "en": "Are you sure!? But there are only five of us...!"}
+{"id": "19562_01229", "speaker": "Tadasuke", "en": "Wow... this is almost too luxurious. I feel kind of bad."}
+{"id": "195af_01230", "speaker": "Maya-san", "en": "It's fine, it's fine. In exchange, let me join in too."}
+{"id": "1961f_01231", "speaker": "Ryo", "en": "Same as ever... this place really gets it."}
+{"id": "196a6_01232", "speaker": "Maya-san", "en": "Did you all enjoy our modest little Christmas Eve?"}
+{"id": "196f0_01233", "speaker": "Takuya", "en": "Absolutely. Thanks, Maya-san."}
+{"id": "19736_01234", "speaker": "Maya-san", "en": "It's going to get cold tonight... get home safe. Well, good night."}
+{"id": "197a2_01235", "speaker": "Everyone", "en": "Good night."}
+{"id": "197e1_01236", "speaker": "Kei", "en": "Well then... I'll stop by the shop on the way home. I've still got one job left."}
+{"id": "19848_01237", "speaker": "Kiriko", "en": "Right now? ...That must be hard."}
+{"id": "1988b_01238", "speaker": "Kei", "en": "I do it because I like it... See you."}
+{"id": "198de_01239", "speaker": "Kiriko", "en": "He's a busy person, isn't he..."}
+{"id": "19919_01240", "speaker": "Tadasuke", "en": "Well, I guess that's our cue to call it a night too. I'd love for all of us to get together again."}
+{"id": "19983_01241", "speaker": "Ryo", "en": "Yeah, it was fun. Next time something's going on, let me know. ...Night."}
+{"id": "199f2_01242", "speaker": "Kiriko", "en": "I hope we meet again. Good night, everyone."}
+{"id": "19a5a_01243", "speaker": "Tadasuke", "en": "I'm heading home too. Thanks for today. See ya, Takuya."}
+{"id": "19aa6_01244", "speaker": "Takuya", "en": "(Now... what should I do?)"}
+{"id": "19ad1_01245", "speaker": "", "en": "(What should I do...?)\n<Maybe I'll walk Nanase-san home...>\n<Maybe one more drink with Ryo...>\n<Maybe I'll walk home with Tadasuke...>"}
+{"id": "19bc4_01246", "speaker": "Takuya", "en": "(It's gotten really late...)"}
+{"id": "19c52_01247", "speaker": "Takuya", "en": "(...Has she already gotten too far ahead?)"}
+{"id": "19c89_01248", "speaker": "Takuya", "en": "(Ah, there she is.)"}
+{"id": "19cac_01249", "speaker": "Takuya", "en": "Nanase-san!"}
+{"id": "19cd9_01250", "speaker": "Kiriko", "en": "Oh... hello. Do you live out this way, too?"}
+{"id": "19d17_01251", "speaker": "Takuya", "en": "(Crap... did I put her on her guard?)"}
+{"id": "19d44_01252", "speaker": "", "en": "(What should I do...?)\n<Thought I'd sober up on the walk home.>\n<It's late, so I'll walk you partway.>\n<I'm not following you or anything.>"}
+{"id": "19ded_01253", "speaker": "Kiriko", "en": "Oh... yes, of course. I might have had too much to drink myself. I was having so much fun."}
+{"id": "19e47_01254", "speaker": "Kiriko", "en": "I start my first job tomorrow... I'm not fit for it like this, am I?"}
+{"id": "19e9b_01255", "speaker": "Takuya", "en": "Don't worry. I've got work tomorrow too."}
+{"id": "19edb_01256", "speaker": "Kiriko", "en": "Oh, my... ufufu. Then, I'll walk with you partway..."}
+{"id": "19f31_01257", "speaker": "Kiriko", "en": "Oh, but... it isn't that far."}
+{"id": "19f62_01258", "speaker": "Takuya", "en": "(It's not like I'm planning to barge into her room or anything...)"}
+{"id": "19faf_01259", "speaker": "Kiriko", "en": "...Um."}
+{"id": "19fdf_01260", "speaker": "Kiriko", "en": "...Then, just partway."}
+{"id": "1a004_01261", "speaker": "Takuya", "en": "(I've just made it more awkward for her...)"}
+{"id": "1a049_01262", "speaker": "Kiriko", "en": "I'm sorry, did I make a face? I was just a little surprised... I'm sorry."}
+{"id": "1a09f_01263", "speaker": "Takuya", "en": "(Though really, I as good as followed her...)"}
+{"id": "1a0e8_01264", "speaker": "Kiriko", "en": "I've never had anyone do this before, so I got a little flustered. ...Then, just partway."}
+{"id": "1a16b_01265", "speaker": "Kiriko", "en": "Um, Minagawa-san... I'll be fine from here."}
+{"id": "1a198_01266", "speaker": "", "en": "(What should I do...?)\n<It's not safe. I'll walk you farther.>\n<Good night... get home safe.>"}
+{"id": "1a21c_01267", "speaker": "Kiriko", "en": "No, really...! Um, thank you so much."}
+{"id": "1a26e_01268", "speaker": "Kiriko", "en": "Good night...!!"}
+{"id": "1a29f_01269", "speaker": "Takuya", "en": "Ah... Nanase-san."}
+{"id": "1a2c0_01270", "speaker": "Takuya", "en": "(Guess I'm the one who's \"not safe\"...)"}
+{"id": "1a308_01271", "speaker": "Kiriko", "en": "Thank you. Good night, Minagawa-san."}
+{"id": "1a356_01272", "speaker": "Takuya", "en": "Will I see you again?"}
+{"id": "1a38b_01273", "speaker": "Kiriko", "en": "I'll come to the bar... Well, I'll be going."}
+{"id": "1a3c2_01274", "speaker": "Takuya", "en": "(Well, time to actually head home...)"}
+{"id": "1a414_01275", "speaker": "Takuya", "en": "(Huh... she's already gone. She walks faster than I thought...)"}
+{"id": "1a456_01276", "speaker": "Takuya", "en": "(Hm... someone's standing there.)"}
+{"id": "1a48d_01277", "speaker": "Ryo", "en": "Evening."}
+{"id": "1a4ac_01278", "speaker": "Takuya", "en": "...Wh-what are you doing here?"}
+{"id": "1a4e5_01279", "speaker": "Ryo", "en": "Pfft... that's my line, isn't it? Didn't you follow me here?"}
+{"id": "1a539_01280", "speaker": "", "en": "(What should I do...?)\n<N-no way... Coincidence, coincidence.>\n<Well... I hadn't had enough to drink.>"}
+{"id": "1a5b4_01281", "speaker": "Ryo", "en": "Coincidence? Did you say you lived this way?"}
+{"id": "1a5ec_01282", "speaker": "Takuya", "en": "I... I was taking a walk to clear my head. A walk."}
+{"id": "1a635_01283", "speaker": "Ryo", "en": "You've got a comeback for everything, but you're not very convincing. ...You just weren't done drinking."}
+{"id": "1a6a3_01284", "speaker": "Ryo", "en": "I can tell. Drinkers' wavelength, maybe?"}
+{"id": "1a6f5_01285", "speaker": "Ryo", "en": "Oh my... you drank plenty, though. Weren't you neck and neck with me?"}
+{"id": "1a745_01286", "speaker": "Takuya", "en": "We both drink like fish. And neither of us is a mean drunk."}
+{"id": "1a799_01287", "speaker": "Ryo", "en": "Seems so. For a drunk... you're quite the gentleman, Takuya."}
+{"id": "1a7e9_01288", "speaker": "Ryo", "en": "Want to have just one drink? Up at my place."}
+{"id": "1a831_01289", "speaker": "Ryo", "en": "But no sex. I'm not that easy, and I'm not starved for it."}
+{"id": "1a887_01290", "speaker": "Takuya", "en": "You sure? I mean... technically, we only just met."}
+{"id": "1a8cd_01291", "speaker": "Ryo", "en": "I told you, you're not getting laid. Don't you want to keep drinking?"}
+{"id": "1a948_01292", "speaker": "Takuya", "en": "(Whoa, she lives in a nice place...)"}
+{"id": "1b44b_01329", "speaker": "Takuya", "en": "(Hm... he's not here. He went this way, didn't he?)"}
+{"id": "1b489_01330", "speaker": "Maya-san", "en": "Huuuh? Oh... so you guys aren't doing an after-party?"}
+{"id": "1b4cd_01331", "speaker": "Takuya", "en": "(That voice...?)"}
+{"id": "1b500_01332", "speaker": "Maya-san", "en": "Hello again."}
+{"id": "1b535_01333", "speaker": "Maya-san", "en": "But I guess... it's not really after-party time. Everyone's got work in the morning..."}
+{"id": "1b590_01334", "speaker": "Takuya", "en": "Maya-san, are you only eating dinner now?"}
+{"id": "1b5cf_01335", "speaker": "Maya-san", "en": "I usually cook for myself. But tonight I figured I'd just nuke something. ...Hence, the convenience store."}
+{"id": "1b63c_01336", "speaker": "Takuya", "en": "On Christmas Eve?"}
+{"id": "1b675_01337", "speaker": "Maya-san", "en": "My, aren't you cheeky. If you hadn't come to my bar, you'd have been in the same boat, and you know it."}
+{"id": "1b6e0_01338", "speaker": "Takuya", "en": "...Busted."}
+{"id": "1b714_01339", "speaker": "Maya-san", "en": "Let's walk home together. You're that way, right?"}
+{"id": "1b771_01340", "speaker": "Maya-san", "en": "Hey... which one's more your type?"}
+{"id": "1b7ac_01341", "speaker": "Maya-san", "en": "Ryo-chan, or Kiriko-chan."}
+{"id": "1b7e9_01342", "speaker": "Takuya", "en": "What? Where'd that come from...?"}
+{"id": "1b826_01343", "speaker": "Maya-san", "en": "You were all smiles while you drank, but deep down it was all dark, swirling desire, wasn't it?"}
+{"id": "1b882_01344", "speaker": "", "en": "(What should I do...?)\n<If I had to pick, Kiriko Nanase, maybe.>\n<Sorry, Tadasuke, but Ryo Izaya, maybe.>\n<No one can beat you, Maya-san.>"}
+{"id": "1b935_01345", "speaker": "Maya-san", "en": "You're thinking, \"I'll mold her into my kind of girl!\" right?"}
+{"id": "1b970_01346", "speaker": "Takuya", "en": "Yeah, exactly that!"}
+{"id": "1b9a3_01347", "speaker": "Maya-san", "en": "Ufufu... Boys are such idiots. Oops, I didn't mean that. Sorry, sorry."}
+{"id": "1ba0d_01348", "speaker": "Maya-san", "en": "I see. Could be nice. How do I put it... friends who evolved into something more? You two could end up like that."}
+{"id": "1ba82_01349", "speaker": "Takuya", "en": "Ahh... I kinda get what you mean."}
+{"id": "1bac3_01350", "speaker": "Maya-san", "en": "But then Tadasuke-kun's chances drop to zero."}
+{"id": "1bafc_01351", "speaker": "Takuya", "en": "We go way back... Honestly, the last thing I want is to make waves with Tadasuke."}
+{"id": "1bb6d_01352", "speaker": "Maya-san", "en": "Just steal her... oops, wrong word. She isn't Tadasuke-kun's girlfriend anyway. Fifty-fifty... Yes, exactly."}
+{"id": "1bc10_01353", "speaker": "Maya-san", "en": "Hmmph! Bo-ring!! Come on, which one!?"}
+{"id": "1bc50_01354", "speaker": "Takuya", "en": "I keep telling you, it's you, Maya-san."}
+{"id": "1bc97_01355", "speaker": "Maya-san", "en": "Nooope, not me. I'll have you know I happen to be seeing someone..."}
+{"id": "1bcf4_01356", "speaker": "Takuya", "en": "Whaaat!? Seriously!? What's he like?"}
+{"id": "1bd38_01357", "speaker": "Maya-san", "en": "You must have met him, Takuya-kun. He used to come to my bar until a little while ago."}
+{"id": "1bd92_01358", "speaker": "Takuya", "en": "Who could it be... N-now I'm dying to knooow."}
+{"id": "1bdcf_01359", "speaker": "Maya-san", "en": "Well... anyway, any romance that happens in my bar stays strictly secret, so feel free to bring your girl by."}
+{"id": "1be5c_01360", "speaker": "Maya-san", "en": "Wait, that just sounds like I'm drumming up business... Ha ha. Well then, good night."}
+{"id": "1beaa_01361", "speaker": "Takuya", "en": "Night, Maya-san."}
+{"id": "1bedb_01362", "speaker": "Takuya", "en": "(......)"}
+{"id": "1bf0e_01363", "speaker": "Takuya", "en": "(\"Kiriko\" and \"Ryo\"...... huh.)"}
+{"id": "1bf43_01364", "speaker": "Takuya", "en": "(\"Ryo\" and \"Kiriko\"...... huh.)"}
+{"id": "1bf78_01365", "speaker": "Takuya", "en": "(For that matter, are they both even single?)"}
+{"id": "1bfd3_01366", "speaker": "Takuya", "en": "Haah..."}
+{"id": "1bfec_01367", "speaker": "Takuya", "en": "All things considered... it was a fun Christmas Eve."}
+{"id": "1c051_01368", "speaker": "Takuya", "en": "Kiriko Nanase. A junior college student... 20 years old."}
+{"id": "1c097_01369", "speaker": "Takuya", "en": "She apparently has enough credits to graduate. Tomorrow she starts a job an acquaintance found, for experience..."}
+{"id": "1c114_01370", "speaker": "Takuya", "en": "College is your last grace period before real life. If it were me, I'd be out having fun nonstop..."}
+{"id": "1c191_01371", "speaker": "Takuya", "en": "Ryo Izaya. An office worker at a big company called TTL... 23 years old."}
+{"id": "1c1eb_01372", "speaker": "Takuya", "en": "With looks like that and a job at a big company, the men at her office must be all over her..."}
+{"id": "1c241_01373", "speaker": "Takuya", "en": "I took her for the type who wraps men around her finger, but I get the feeling there's more to her than that."}
+{"id": "1c2bc_01374", "speaker": "Takuya", "en": "Kei Kamine. Works at an auto repair shop nearby... 23 years old."}
+{"id": "1c30c_01375", "speaker": "Takuya", "en": "He works near my office, so I'd known his face for a while. Why did I remember him, though..."}
+{"id": "1c36f_01376", "speaker": "Takuya", "en": "A pretty face and grease-stained coveralls. I guess that mismatch is what stuck with me."}
+{"id": "1c3e6_01377", "speaker": "Takuya", "en": "And then... one guy who doesn't matter at all."}
+{"id": "1c422_01378", "speaker": "Takuya", "en": "Tadasuke Enomoto. My best friend since middle school... 23 years old."}
+{"id": "1c46e_01379", "speaker": "Takuya", "en": "Unusually for a friend of mine, he got into a top university and is near the top of his class. The odd one out."}
+{"id": "1c4df_01380", "speaker": "Takuya", "en": "Then again, he's clueless about everything else, so as a human being, it all evens out."}
+{"id": "1c54b_01381", "speaker": "Takuya", "en": "Until yesterday we were total strangers... and yet we had such a great time. We must have really clicked..."}

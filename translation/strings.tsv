@@ -1,0 +1,92 @@
+# PRIME GIRL: English strings of the executable (id<TAB>text; \n \t \\ escaped)
+exe.date.1224	Dec 24 (SUNDAY) 
+exe.date.1225	Dec 25 (MONDAY) 
+exe.date.1226	Dec 26 (TUESDAY) 
+exe.date.1227	Dec 27 (WEDNESDAY) 
+exe.date.1228	Dec 28 (THURSDAY) 
+exe.date.1229	Dec 29 (FRIDAY) 
+exe.date.1230	Dec 30 (SATURDAY) 
+exe.date.1231	Dec 31 (SUNDAY) 
+exe.date.0101	Jan 1 (MONDAY) 
+exe.date.0102	Jan 2 (TUESDAY) 
+exe.date.0103	Jan 3 (WEDNESDAY) 
+exe.date.0104	Jan 4 (THURSDAY) 
+exe.date.0105	Jan 5 (FRIDAY) 
+exe.date.0106	Jan 6 (SATURDAY) 
+exe.date.0107	Jan 7 (SUNDAY) 
+exe.date.0108	Jan 8 (MONDAY) 
+exe.date.0109	Jan 9 (TUESDAY) 
+exe.date.0110	Jan 10 (WEDNESDAY) 
+exe.date.0111	Jan 11 (THURSDAY) 
+exe.date.0112	Jan 12 (FRIDAY) 
+exe.date.0113	Jan 13 (SATURDAY) 
+exe.date.0114	Jan 14 (SUNDAY) 
+exe.date.0115	Jan 15 (MONDAY) 
+exe.date.0116	Jan 16 (TUESDAY) 
+exe.date.0117	Jan 17 (WEDNESDAY) 
+exe.date.0118	Jan 18 (THURSDAY) 
+exe.date.0119	Jan 19 (FRIDAY) 
+exe.date.0120	Jan 20 (SATURDAY) 
+exe.creneau.1	earlyMORNING
+exe.creneau.2	MORNING
+exe.creneau.3	DAYTIME1
+exe.creneau.4	DAYTIME2
+exe.creneau.5	EVENING
+exe.creneau.6	NIGHT1
+exe.creneau.7	NIGHT2
+exe.creneau.8	dead of NIGHT
+exe.format.emplacement	%s%s  %4d/%2d/%2d  %2d:%.2d:%.2d
+exe.format.numero	
+exe.confirmer.quitter	You are about to quit the game.\nAre you sure?
+exe.titre.quitter	Confirm Quit
+exe.confirmer.charger	You are about to load save No. %d.\nAre you sure?
+exe.titre.charger	Confirm Load
+exe.confirmer.ecraser	You are about to overwrite save No. %d.\nAre you sure?
+exe.titre.sauvegarder	Confirm Save
+exe.erreur.fichier-sauvegarde	The save file contains an error.\nLOAD and SAVE cannot be used during play.
+exe.erreur.ecriture	The data could not be written for an unknown reason.
+exe.erreur.sauvegarde-inutilisable	This save data cannot be used.\nA new file will be created.
+exe.titre.message	Message
+exe.titre.erreur-fatale	Fatal Error
+exe.police.defaut	MS Gothic
+exe.police.filtre	
+exe.erreur.carte	%d = The specified map ID is not registered and cannot be used.
+exe.erreur.directx	Failed to initialize DirectX.\nCannot continue.
+exe.erreur.dmusic-loader	Failed to get IDirectMusicLoader.\nCannot continue.
+exe.erreur.dmusic-performance	Failed to get IDirectMusicPerformance.\nCannot continue.
+exe.erreur.dmusic-segment	Failed to initialize the primary segment.\nCannot continue.
+exe.erreur.dmusic-midi	Failed to set the MIDI directory for loading.\nCannot continue.
+exe.erreur.dsound	Failed to initialize DirectX Sound.\nCannot continue.
+exe.erreur.dsound-cooperation	Failed to set the cooperative level.\nCannot continue.
+exe.erreur.dsound-tampon	Failed to create the primary buffer.\nCannot continue.
+exe.erreur.dsound-format	Failed to set the primary buffer format.
+exe.erreur.fenetre	Failed to initialize the window.\nCannot continue.
+exe.erreur.dib	Failed to create the DIB.\nCannot continue.
+exe.erreur.jeu	Failed to initialize the game.\nCannot continue.
+exe.erreur.pile-appels	No more subroutines can be called with the call instruction.\nCall nesting is limited to 10 levels.\nThe game will not run correctly from this point on.
+exe.erreur.appel-retour	The number of call and ret instructions does not match.\nPlease check the script.\nThe game will not run correctly from this point on.
+exe.erreur.version-script	This script cannot be run because its version differs from the driver's.
+exe.erreur.memoire-script	Failed to allocate the memory needed to run the script.
+exe.erreur.memoire-variables	Failed to allocate memory for script variables.
+exe.erreur.memoire-systeme	Failed to allocate memory for system variables.
+exe.erreur.memoire-pieces	Failed to allocate memory for parts.
+exe.erreur.cg-pieces	Failed to instantiate the parts CG.
+exe.erreur.memoire-puces	Failed to allocate memory for chips.
+exe.erreur.memoire-animation	Failed to allocate memory for animation.
+exe.erreur.memoire-controle	Failed to allocate internal check memory.
+exe.erreur.ecran-travail	Failed to create the work screen.
+exe.erreur.versions	%s\nScript = %d : %d\nDriver = %d : %d
+exe.erreur.lecture-script	Failed to read the script file.
+exe.ressource.avis-32bits.titre	Notice - PRIME GIRL
+exe.ressource.avis-32bits.texte	This game is designed to look its best in 32-bit color mode.\nIf your video card supports 32-bit color, we recommend playing in that mode.
+exe.ressource.avis-32bits.case	Do not show this message again.
+exe.ressource.erreur-scenario	Failed to initialize the scenario data.
+exe.ressource.erreur-effets	Failed to instantiate the effect CG.
+exe.ressource.erreur-sauvegarde	The save file contains an error.\nLOAD and SAVE cannot be used during play.
+exe.ressource.erreur-ecriture	Failed to save the data.
+exe.ressource.erreur-menu	Failed to initialize the menus.
+exe.ressource.erreur-directx	Failed to initialize DirectX.\nDirectX 8.0 or later must be installed on your computer to play this game.
+exe.ressource.debug-drapeaux	Scenario Flag List - Debug
+exe.ressource.debug-fonctions	Function History - Debug
+moteur.titre.titre	Confirm Return to Title
+moteur.confirmer.titre	You are about to return to the title screen.\nAre you sure?

@@ -1,0 +1,65 @@
+# PRIME GIRL: English text of the remade text images
+# image rank<TAB>key<TAB>text (\n = line break); read by outils/pg_images.py
+0009	mois.12	DEC
+0009	mois.1	JAN
+0001	lieu.gare	Station
+0001	lieu.hiiragi	Hiiragi St.
+0001	lieu.parc	Park
+0001	lieu.superette	Conv. Store
+0001	lieu.maison	Home
+0001	lieu.kiriko	Kiriko's
+0001	lieu.ryo	Ryo's
+0001	lieu.kei	Kei's
+0001	lieu.carrefour	T-Junction
+0013	entete.historique	PLAY HISTORY
+0013	entete.partie	CURRENT GAME
+0013	libelle.cg	EVENT CG
+0013	libelle.epilogues	EPILOGUES
+0013	rang.parfait	Perfect Takuya
+0013	rang.presque	Nearly Takuya
+0013	rang.assez	Quite Takuya
+0013	rang.plutot	Fairly Takuya
+0013	rang.vaguement	Vaguely Takuya
+0013	rang.debut	Starter Takuya
+0000	titre.01	Akasaka 3-chome
+0000	titre.02	Where It Began
+0000	titre.03	Goodbye Corner
+0000	titre.08	Beyond the Window
+0000	titre.10	Because You're Here
+0000	titre.11	Mask
+0000	titre.14	Facing Tomorrow
+0556	texte	This story is a work of fiction.\nAll names of persons, groups, and other entities,\nas well as all incidents,\nare entirely fictitious.
+0569	texte	Bonus Theater
+0570	texte	Everyone has a public face\nand a hidden one.
+0571	texte	So which one is your true face?
+0572	texte	Hiding your true face behind a mask...\nThere's no need to agonize.\nI want you to lay it all bare.
+0574	texte	Planning & Production    team SALSTAFF
+0575	titre	Starring
+0575	noms	Hidden Kiriko Nanase\nTakuya Minagawa\nThe Boss
+0576	titre	Starring
+0576	noms	Kiriko Nanase\nRyo Izaya\nKamine x Enomoto
+0577	titre	URAIME GIRL
+0577	fin	- THE END -
+0592	texte	And so the night at Shirouchi Hot Springs wore on...
+0600	texte	One day, in the town of Ayakane...
+0607	texte	On sale Friday, October 26, 2001
+0617	texte	And you...
+0226	nom	Kiriko Nanase
+0226	bandeau	<< Incoming Call >>
+0226	touche	CALL
+0227	nom	Ryo Izaya
+0228	nom	Tadasuke Enomoto
+0230	bandeau	<< Missed Call >>
+0230	mode	♥ Silent Mode
+0231	entete	Thu 1/11 11:14 PM
+0231	libelle	Call History
+0231	nom	Kamine
+0231	date	Thu 1/11
+0231	heure	11:11 PM
+0216	voeux	Happy New Year
+0216	date	New Year's Day, 2001
+0216	ligne1	Here's to another year!
+0216	ligne2	Let's go for a drink sometime.
+0216	signature	Kei Kamine
+0217	ami	Your best friend,
+0217	nom	TADASUKE
