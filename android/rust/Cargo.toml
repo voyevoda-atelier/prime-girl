@@ -1,0 +1,28 @@
+[package]
+name = "prime-girl-android"
+version = "0.1.0"
+edition = "2024"
+description = "Bibliothèque libmain.so de l'app Android de PRIME GIRL : point d'entrée SDL_main du moteur réécrit"
+license = "MIT"
+publish = false
+
+[lib]
+# SDLActivity charge libSDL3.so puis libmain.so et y appelle SDL_main.
+name = "main"
+crate-type = ["cdylib"]
+path = "src/lib.rs"
+
+[features]
+default = ["fenetre"]
+# Le lanceur du moteur (moteur/src/main.rs) est compilé ici comme module ;
+# son code de fenêtre est sous `cfg(feature = "fenetre")`.
+fenetre = []
+
+[dependencies]
+prime-girl = { path = "../../moteur" }
+sdl3-sys = "0.7.4"
+
+[profile.release]
+opt-level = 3
+debug = "line-tables-only"
+panic = "unwind"

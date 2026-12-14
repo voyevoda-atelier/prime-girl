@@ -1,0 +1,11 @@
+# Third-party sources and builds (fetched or produced by compiler.sh)
+sources-tierces/
+build/
+.gradle/
+app/build/
+app/src/main/jniLibs/
+app/src/main/assets/
+rust/target/
+local.properties
+# Optional launcher icon made by the player from their own copy (not shipped)
+app/src/icone/

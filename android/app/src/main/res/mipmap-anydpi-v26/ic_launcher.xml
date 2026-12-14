@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Neutral icon (Android's default). A personal icon placed in
+     app/src/icone/res (ignored by git) overrides this file in debug and
+     release builds. -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@android:color/darker_gray" />
+    <foreground android:drawable="@android:drawable/sym_def_app_icon" />
+</adaptive-icon>
