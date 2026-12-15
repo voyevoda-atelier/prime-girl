@@ -298,6 +298,9 @@ struct ChoixActif {
     /// Couches « normale » et « survolée » de la taille de l'écran (ARGB).
     normale: Surface,
     survol: Surface,
+    /// Choix sur le texte : pour chaque mot-clé, pixels de ses lettres
+    /// (indices dans la couche) qui passent au rouge quand il est survolé.
+    lettres: Vec<Vec<u32>>,
     survole: Option<usize>,
     delai: i32,
     echeance: u32,
@@ -419,6 +422,10 @@ struct Texte {
     prochain: u32,
     /// Couche ARGB du texte (transparente hors des lettres).
     couche: Surface,
+    /// Lettres des mots-clés de la page : rang du mot-clé + 1 là où une de
+    /// ses lettres (sans l'ombre) a été dessinée, 0 ailleurs. Sert à
+    /// recolorer le mot survolé lettre par lettre (`recolorer`).
+    masque: Surface,
     /// Coupures par mots de l'élément de texte en cours (`mise_en_page`) et
     /// indice de cet élément.
     coupures: Vec<usize>,
@@ -579,7 +586,10 @@ fn tronc(v: i32) -> i32 {
 }
 
 impl Jeu {
-    pub fn ouvrir(dossier: &Path, police: Police, reglages: Reglages) -> Result<Jeu, String> {
+    pub fn ouvrir(dossier: &Path, mut police: Police, reglages: Reglages) -> Result<Jeu, String> {
+        // Lettres posées dans la cellule comme avec MS Gothic, quelle que soit
+        // la police japonaise du système (voir `Police::ligne_de_base_ms_gothic`).
+        police.ligne_de_base_ms_gothic();
         let lire = |n: &str| -> Result<PathBuf, String> {
             // Les noms sont en minuscules dans l'installation ; on tolère la casse.
             let p = dossier.join(n);
@@ -676,6 +686,7 @@ impl Jeu {
                 mots_cles: Vec::new(),
                 prochain: 0,
                 couche: Surface::new(LARGEUR, HAUTEUR, 0),
+                masque: Surface::new(LARGEUR, HAUTEUR, 0),
                 coupures: Vec::new(),
                 coupures_pc: None,
                 lignes: 0,
@@ -1593,24 +1604,32 @@ impl Jeu {
         t.x_max_page = 0;
         let (x, y, w, h) = FENETRE;
         t.couche.remplir(x, y, w, h, 0);
+        t.masque.remplir(x, y, w, h, 0);
     }
 
     /// Caractère d'un octet : police latine s'il y en a une ; cellule fixe
     /// de 11 pixels, ou avance propre en mode proportionnel. Rend l'avance.
     fn dessiner_simple(&mut self, c: char) -> i32 {
         let (x, y, coul) = (self.texte.x, self.texte.y, colorref(self.texte.couleur));
+        let marque = self.marque_mot_cle();
         let p = self.latine.as_ref().unwrap_or(&self.police);
-        let couche = &mut self.texte.couche;
+        let t = &mut self.texte;
         if self.reglages.latin_proportionnel {
             if self.reglages.ombre {
-                p.dessiner(couche, x + 1, y + 1, c, 0x000000);
+                p.dessiner(&mut t.couche, x + 1, y + 1, c, 0x000000);
             }
-            p.dessiner(couche, x, y, c, coul)
+            if let Some(m) = marque {
+                p.dessiner(&mut t.masque, x, y, c, m);
+            }
+            p.dessiner(&mut t.couche, x, y, c, coul)
         } else {
             if self.reglages.ombre {
-                p.dessiner_cellule(couche, x + 1, y + 1, c, 0x000000, AVANCE_SIMPLE);
+                p.dessiner_cellule(&mut t.couche, x + 1, y + 1, c, 0x000000, AVANCE_SIMPLE);
             }
-            p.dessiner_cellule(couche, x, y, c, coul, AVANCE_SIMPLE)
+            if let Some(m) = marque {
+                p.dessiner_cellule(&mut t.masque, x, y, c, m, AVANCE_SIMPLE);
+            }
+            p.dessiner_cellule(&mut t.couche, x, y, c, coul, AVANCE_SIMPLE)
         }
     }
 
@@ -1619,7 +1638,15 @@ impl Jeu {
         if self.reglages.ombre {
             self.police.dessiner(&mut self.texte.couche, x + 1, y + 1, c, 0x000000);
         }
+        if let Some(m) = self.marque_mot_cle() {
+            self.police.dessiner(&mut self.texte.masque, x, y, c, m);
+        }
         self.police.dessiner(&mut self.texte.couche, x, y, c, coul)
+    }
+
+    /// Valeur du masque pour la lettre en cours : rang du mot-clé ouvert + 1.
+    fn marque_mot_cle(&self) -> Option<u32> {
+        (self.texte.mot_cle && !self.texte.mots_cles.is_empty()).then_some(self.texte.mots_cles.len() as u32)
     }
 
     /// Exécute une commande ; rend vrai si le gestionnaire d'origine rend 1
@@ -2554,15 +2581,15 @@ impl Jeu {
             zones.push(Zone { cible, rect: (x, y, w, h) });
         }
         let sur_texte = ch.genre == 0;
+        let mut lettres = Vec::new();
         if sur_texte {
             // Genre 0 : copie de la couche de texte ; le mot-clé survolé
             // passe en rouge (FUN_0040bfd0).
             normale = self.texte.couche.clone();
-            survol = self.texte.couche.clone();
-            for z in &zones {
-                let (x, y, w, h) = z.rect;
-                recolorer(&mut survol, x, y, w, h, colorref(COULEUR_SURVOL));
-            }
+            survol = Surface::new(0, 0, 0);
+            lettres = (0..zones.len())
+                .map(|k| lettres_mot_cle(&self.texte.couche, &self.texte.masque, k as u32 + 1, colorref(COULEUR_MOT_CLE)))
+                .collect();
         } else if ch.genre != 4 {
             // FUN_00411740(1) : la fenêtre de texte est cachée.
             self.texte.visible = false;
@@ -2573,6 +2600,7 @@ impl Jeu {
             zones,
             normale,
             survol,
+            lettres,
             survole: None,
             delai,
             echeance: maintenant.wrapping_add(delai.max(0) as u32),
@@ -2720,9 +2748,8 @@ impl Jeu {
             match &choix {
                 Some(c) if c.sur_texte => {
                     let mut couche = c.normale.clone();
-                    if let Some(i) = c.survole {
-                        let (x, y, w, h) = c.zones[i].rect;
-                        couche.copier(x, y, &c.survol, x, y, w, h);
+                    if let Some(l) = c.survole.and_then(|i| c.lettres.get(i)) {
+                        recolorer(&mut couche, l, colorref(COULEUR_SURVOL));
                     }
                     self.sortie.poser_couche(&couche);
                 }
@@ -2923,19 +2950,37 @@ fn poser(dst: &mut Surface, cle: Option<u32>, x: i32, y: i32, src: &Surface, sx:
     }
 }
 
-/// Lettres d'un rectangle de la couche de texte recolorées (FUN_0040bfd0,
-/// niveau 0x80 = couleur pleine). L'original recolore tout ce qui n'est pas
-/// transparent, ombre comprise. Écart volontaire : l'ombre (pixels noirs)
-/// reste noire, sinon les lettres lissées se fondent dans leur ombre et le
-/// mot survolé devient une tache rouge.
-fn recolorer(s: &mut Surface, x: i32, y: i32, w: i32, h: i32, c: u32) {
-    for j in y.max(0)..(y + h).min(s.h) {
-        for i in x.max(0)..(x + w).min(s.l) {
-            let k = (j * s.l + i) as usize;
-            let p = s.px[k];
-            if p >> 24 != 0 && p & 0xff_ffff != 0 {
-                s.px[k] = (p & 0xff00_0000) | (c & 0xff_ffff);
+/// Pixels des lettres du mot-clé marqué `marque` dans le masque et encore
+/// visibles dans la couche : de la couleur des mots-clés (là où l'ombre
+/// d'une lettre suivante, noire, ou une lettre blanche voisine les recouvre,
+/// le pixel n'en fait plus partie).
+fn lettres_mot_cle(couche: &Surface, masque: &Surface, marque: u32, couleur: u32) -> Vec<u32> {
+    let (x, y, w, h) = FENETRE;
+    let mut v = Vec::new();
+    for j in y.max(0)..(y + h).min(couche.h) {
+        for i in x.max(0)..(x + w).min(couche.l) {
+            let k = (j * couche.l + i) as usize;
+            let (m, p) = (masque.px[k], couche.px[k]);
+            if m >> 24 != 0 && m & 0xff_ffff == marque && p >> 24 != 0 && p & 0xff_ffff == couleur & 0xff_ffff {
+                v.push(k as u32);
             }
+        }
+    }
+    v
+}
+
+/// Mot-clé survolé (FUN_0040bfd0, niveau 0x80 = couleur pleine) : ses
+/// lettres prennent la couleur `c`, chaque pixel garde sa couverture (alpha)
+/// ; l'ombre et le reste de la page ne changent pas. Écart volontaire :
+/// l'original recolore tout ce qui n'est pas transparent dans le rectangle du
+/// mot (hauteur de l'interligne), ombre comprise. Avec MS Gothic les lettres
+/// y tiennent ; avec des lettres lissées l'ombre rougie faisait du mot une
+/// tache, et les jambages d'Arimo (g, p, y) dépassent le rectangle d'un ou
+/// deux pixels, pris en haut par la ligne du dessus et laissés cyan en bas.
+fn recolorer(s: &mut Surface, lettres: &[u32], c: u32) {
+    for &k in lettres {
+        if let Some(p) = s.px.get_mut(k as usize) {
+            *p = (*p & 0xff00_0000) | (c & 0xff_ffff);
         }
     }
 }
@@ -2944,17 +2989,32 @@ fn recolorer(s: &mut Surface, x: i32, y: i32, w: i32, h: i32, c: u32) {
 mod essais_recolorer {
     use super::*;
 
-    /// Le mot survolé change de couleur, son ombre reste noire, le vide
-    /// reste vide et rien ne change hors du rectangle.
+    /// Seuls les pixels du mot marqué et de la couleur des mots-clés passent
+    /// au rouge, couverture gardée : ombre, autre mot-clé, lettre blanche
+    /// posée sur le mot et vide ne changent pas.
     #[test]
-    fn l_ombre_reste_noire() {
-        let mut s = Surface::new(4, 1, 0);
-        s.px[0] = 0xff00_ffff; // lettre
-        s.px[1] = 0x8000_0000; // ombre
-        s.px[2] = 0; // vide
-        s.px[3] = 0xff00_ffff; // lettre hors du rectangle
-        recolorer(&mut s, 0, 0, 3, 1, 0xff_0000);
-        assert_eq!(s.px, vec![0xffff_0000, 0x8000_0000, 0, 0xff00_ffff]);
+    fn seules_les_lettres_du_mot() {
+        let (_, y0, _, _) = FENETRE;
+        let mut couche = Surface::new(LARGEUR, HAUTEUR, 0);
+        let mut masque = Surface::new(LARGEUR, HAUTEUR, 0);
+        let k = |i: i32| (y0 * LARGEUR + i) as usize;
+        let cyan = 0x0000_ffff;
+        couche.px[k(0)] = 0x8000_0000 | cyan; // lettre du mot 1, lissée
+        masque.px[k(0)] = 0x8000_0001;
+        couche.px[k(1)] = 0xc000_0000; // ombre posée sur une lettre du mot 1
+        masque.px[k(1)] = 0xff00_0001;
+        couche.px[k(2)] = 0xff00_0000 | cyan; // lettre du mot 2
+        masque.px[k(2)] = 0xff00_0002;
+        couche.px[k(3)] = 0xff_ffffff; // lettre blanche posée sur le mot 1
+        masque.px[k(3)] = 0x4000_0001;
+        let l = lettres_mot_cle(&couche, &masque, 1, cyan);
+        assert_eq!(l, vec![k(0) as u32]);
+        let avant = couche.clone();
+        recolorer(&mut couche, &l, 0xff_0000);
+        assert_eq!(couche.px[k(0)], 0x80ff_0000);
+        for i in 1..5 {
+            assert_eq!(couche.px[k(i)], avant.px[k(i)]);
+        }
     }
 }
 

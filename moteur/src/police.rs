@@ -101,6 +101,25 @@ impl Police {
         self.ascendante = autre.ascendante;
     }
 
+    /// Ligne de base à 220/256 du cadratin sous le haut de la cellule, comme
+    /// MS Gothic, la police de l'original (cadratin de 256 unités, ascendante
+    /// 220, descendante 36 : 19 pixels pour 22). Le rectangle d'un mot-clé
+    /// (hauteur de l'interligne depuis le haut de la cellule) suppose cette
+    /// ligne de base. Sans elle, la ligne de base dépend de la police japonaise
+    /// trouvée : 19 px avec Hiragino (Mac), 26 px avec Noto Sans CJK
+    /// (Android, interligne compris dans son ascendante) ; les lettres y
+    /// descendaient de 7 px sous leur rectangle.
+    pub fn ligne_de_base_ms_gothic(&mut self) {
+        let upem = self.font.units_per_em().unwrap_or(1000.0);
+        let em = self.echelle.y * upem / self.font.height_unscaled();
+        self.ascendante = em * 220.0 / 256.0;
+    }
+
+    /// Ligne de base en pixels sous le haut de la cellule (avant arrondi).
+    pub fn ascendante(&self) -> f32 {
+        self.ascendante
+    }
+
     pub fn trouver(explicite: Option<&str>, taille_em: f32) -> Result<Police, String> {
         if let Some(c) = explicite {
             return Police::charger(c, taille_em);

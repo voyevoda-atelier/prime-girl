@@ -234,6 +234,7 @@ impl Jeu {
         // page précédente est abandonné.
         self.attente = Attente::Rien;
         self.texte.couche = Surface::new(LARGEUR, HAUTEUR, 0);
+        self.texte.masque = Surface::new(LARGEUR, HAUTEUR, 0);
         let debut = p * PAR_PAGE;
         let fin = (debut + PAR_PAGE).min(nb);
         self.effet = Some(Effet::Page(Box::new(DessinPage {
@@ -330,6 +331,7 @@ impl Jeu {
             zones,
             normale,
             survol,
+            lettres: Vec::new(),
             survole: None,
             delai: 0,
             echeance: maintenant,
@@ -346,6 +348,7 @@ impl Jeu {
     fn page_musique(&mut self) {
         let p0 = self.partie0();
         self.texte.couche = Surface::new(LARGEUR, HAUTEUR, 0);
+        self.texte.masque = Surface::new(LARGEUR, HAUTEUR, 0);
         let mut normale = Surface::new(LARGEUR, HAUTEUR, 0);
         let mut survol = Surface::new(LARGEUR, HAUTEUR, 0);
         let mut zones = Vec::new();

@@ -398,7 +398,19 @@ made them; the method is in [translation.md](translation.md).
   Sans CJK JP (SIL OFL 1.1) reduced to code page 932 with `hb-subset`
   (about 4 MB instead of 19) and shipped in the APK.
 - **Why.** MS Gothic is not free; the system font is usually there.
-- **Decided by.** We, 13 Dec.
+- **Consequence (15 Dec).** Whatever Japanese font is found, text is placed
+  on MS Gothic's baseline: 220/256 of the em below the top of the line,
+  19 px at 22 px. Before, the baseline came from the font found: 19 px with
+  Hiragino on a Mac, 26 px with Noto Sans CJK on Android, whose ascent
+  includes its line gap. On Android every letter sat 7 px lower than the
+  keyword rectangles (one line height from the top of the line, as in the
+  original): a keyword under the finger was red at the top and cyan at the
+  bottom, the bottom of the line above turned red too, and a tap on the
+  lower part of a keyword could miss it. Reported by the author after
+  playing on the phone, reproduced on the emulator. The Mac rendering is
+  unchanged (ten screenshots identical byte for byte). The figures for MS
+  Gothic are its commonly known metrics, not read from the font file.
+- **Decided by.** We, 13 Dec; baseline, we, 15 Dec.
 
 ## D22. No build-machine paths in the APK
 
@@ -453,7 +465,7 @@ original's behaviour.
 | TITLE on touch | no confirmation | confirmation | D19 | we, 14 Dec |
 | Clock under menus | keeps running | stops while a menu is open or the app is in background | a timed choice must not expire behind a menu | review, we, 14 Dec |
 | Effects timing | one step per 16 ms frame | stepped in 16 ms ticks whatever the display rate | same look on 60, 90 or 120 Hz screens | we, 13 Dec |
-| Hovered keyword turns red, its shadow stays black | the whole rectangle of the word is recoloured, shadow included (`FUN_0040bfd0` at full strength) | only the letters are recoloured | with anti-aliased letters a red shadow fuses with the word into a red smear; reported after the first session on a real phone | we, 14 Dec (commit `1e4aec1`) |
+| Hovered keyword turns red, its shadow stays black | the whole rectangle of the word is recoloured, shadow included (`FUN_0040bfd0` at full strength) | exactly the letters of the word are recoloured, each pixel keeping its coverage (the engine remembers which pixels each keyword drew); the click area is still the rectangle | with anti-aliased letters a red shadow fuses with the word into a red smear (14 Dec); Arimo's descenders (g, p, y) reach one or two pixels past the rectangle, so a rectangle leaves their tips cyan and reddens the tips of the line above (15 Dec) | we, 14 and 15 Dec |
 | Safeties | division by zero, opcode range, stack overflow unguarded | division by zero gives 0; bad values in saves refused; an unknown command is logged and skipped | a crash must not lose a game | we, 13–14 Dec |
 | `r[0]` changed during a replayed scene | does nothing (dead end) | back to the title | no screen without exit | we, 14 Dec |
 | Right click while a thumbnail page is drawing | back to the title | ignored until the page is ready | harmless difference, left as is | we, 14 Dec |

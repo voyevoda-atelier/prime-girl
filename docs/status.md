@@ -74,8 +74,11 @@ compared with the original game, which this project has never run.
   outer screen simulated): every menu by touch, saves and loads with
   byte-identical screenshots before saving and after loading, background
   and return, forced stops, the Back key, two-finger skip, title modes.
-- On a real foldable phone: installed, played by the author for a first
-  session; one defect reported (the shadow of a hovered keyword) and fixed.
+- On a real foldable phone: installed and played by the author. One defect
+  reported, in two steps: the keyword under the finger was badly coloured.
+  A first fix (its shadow) was not enough; the cause, text placed too low
+  with Android's Japanese font, was found and fixed on 15 December. That
+  second fix was checked on a Mac with the Android font, not on a phone.
 
 ## Not verified
 

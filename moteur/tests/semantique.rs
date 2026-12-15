@@ -86,6 +86,11 @@ fn jeu(code: &Code, nb_etiquettes: usize, nom: &str) -> Option<Jeu> {
             return None;
         }
     };
+    Some(jeu_avec(code, nb_etiquettes, nom, police))
+}
+
+/// Comme `jeu`, avec la police des répliques donnée.
+fn jeu_avec(code: &Code, nb_etiquettes: usize, nom: &str, police: Police) -> Jeu {
     let dir: PathBuf = std::env::temp_dir().join(format!("prime-girl-test-{nom}-{}", std::process::id()));
     std::fs::create_dir_all(&dir).unwrap();
     let mut s = vec![0x49, 0x00, 0x90, 0x00];
@@ -114,7 +119,7 @@ fn jeu(code: &Code, nb_etiquettes: usize, nom: &str) -> Option<Jeu> {
     // Le script est en mémoire et les archives restent ouvertes : le
     // dossier temporaire peut partir tout de suite.
     let _ = std::fs::remove_dir_all(&dir);
-    Some(j)
+    j
 }
 
 fn jouer(j: &mut Jeu) {
@@ -387,4 +392,82 @@ fn mot_cle_ascii_et_coupure_par_mots() {
     assert_eq!(j.lignes_page(), 3);
     assert_eq!(j.journal.coupures, 2);
     assert!(j.x_max_page() <= prime_girl::mise_en_page::BORD_DROIT);
+}
+
+/// Mot-clé survolé avec la géométrie du téléphone : police japonaise dont
+/// l'ascendante (25,5 px pour 22, comme Noto Sans CJK sur Android) dépasse
+/// celle de MS Gothic (19 px), lettres Arimo grasses lissées avec leur
+/// ombre, mise en page proportionnelle, lignes voisines à jambages. Les
+/// pixels sont ceux du dessin réel. Le rouge doit couvrir toutes les lettres
+/// du mot et elles seules, et un appui sur le bas du mot doit le choisir.
+/// Défaut du 14/12 au soir : le rectangle restait 7 px au-dessus des lettres
+/// (haut des lettres rouge, bas cyan, bas de la ligne du dessus rouge).
+#[test]
+fn mot_cle_survole_rouge_sur_toutes_ses_lettres() {
+    let mut c = Code::default();
+    c.b.extend_from_slice(b"Gypsy jog, quietly.\0");
+    c.b.extend_from_slice(b"<happy gypsy pug>\0");
+    c.b.extend_from_slice(b"Jolly ghost, yes.\0");
+    // Choix par mots-clés : 1 élément de genre 0 vers L0, type 0, sans délai.
+    c.op(0x18).s8(1).s8(0).v(0).v(u32::MAX).s8(0).v(0);
+    c.aller(1);
+    c.etiquette(); // L0
+    c.affecter(G + 9, 1);
+    c.etiquette(); // L1
+    // Police des répliques à grande ascendante : Arimo, ligne de base prise
+    // sur Arimo à 28,2 px (19,92 × 28,2 / 22 = 25,5).
+    let mut pj = Police::arimo(22.0, 700.0);
+    pj.aligner_sur(&Police::arimo(28.2, 400.0));
+    let mut j = jeu_avec(&c, 2, "survol", pj);
+    j.police_latine(Police::arimo(22.0, 700.0));
+    j.reglages.latin_proportionnel = true;
+    j.reglages.ombre = true;
+    j.reglages.auto = false;
+    let mut a = AudioMuet::default();
+    let mut t = 0u32;
+    while !j.en_choix() && t < 400 {
+        j.avancer(t * 16, &Entree::default(), &mut a);
+        t += 1;
+    }
+    assert!(j.en_choix(), "le choix attend le joueur");
+    let r = j.rectangles_mots_cles();
+    assert_eq!(r.len(), 1);
+    let (rx, ry, rl, rh) = r[0];
+    j.avancer(t * 16, &Entree { souris: (-1, -1), ..Entree::default() }, &mut a);
+    let normale = j.composer().clone();
+    let e = Entree { souris: (rx + rl / 2, ry + rh / 2), mouvement: true, ..Entree::default() };
+    j.avancer(t * 16, &e, &mut a);
+    let survol = j.composer().clone();
+    let rvb = |p: u32| ((p >> 16) & 0xff, (p >> 8) & 0xff, p & 0xff);
+    // Fond noir (jeu factice sans images) : un pixel de lettre du mot-clé
+    // est cyan assombri par sa couverture (rouge nul, vert = bleu), une
+    // lettre ordinaire grise ou blanche, l'ombre noire.
+    let (mut cyan, mut rouges, mut autres_changes) = (0, 0, 0);
+    let (mut y_min, mut y_max, mut x_min, mut x_max) = (i32::MAX, 0, i32::MAX, 0);
+    for (k, (&n, &s)) in normale.px.iter().zip(&survol.px).enumerate() {
+        let (nr, nv, nb) = rvb(n);
+        let est_cyan = nr == 0 && nb > 0 && nv == nb;
+        if est_cyan {
+            cyan += 1;
+            let (x, y) = (k as i32 % normale.l, k as i32 / normale.l);
+            (y_min, y_max, x_min, x_max) = (y_min.min(y), y_max.max(y), x_min.min(x), x_max.max(x));
+            let (sr, sv, sb) = rvb(s);
+            if sr > 0 && sv == 0 && sb == 0 {
+                rouges += 1;
+            }
+        } else if s != n {
+            autres_changes += 1;
+        }
+    }
+    assert!(cyan > 300, "lettres du mot-clé trouvées : {cyan}");
+    assert_eq!(rouges, cyan, "pixels du mot restés cyan au survol : {}", cyan - rouges);
+    assert_eq!(autres_changes, 0, "pixels hors du mot changés au survol");
+    // Appui au doigt sur le bas des lettres (aux trois quarts de leur
+    // hauteur, au milieu du mot).
+    let p = ((x_min + x_max) / 2, y_min + (y_max - y_min) * 3 / 4);
+    j.avancer(t * 16, &Entree { souris: p, clic: true, mouvement: true, ..Entree::default() }, &mut a);
+    for u in 1..60u32 {
+        j.avancer((t + u) * 16, &Entree::default(), &mut a);
+    }
+    assert_eq!(j.variables_g()[9], 1, "appui en {p:?} sur le bas du mot-clé (rectangle {:?})", r[0]);
 }

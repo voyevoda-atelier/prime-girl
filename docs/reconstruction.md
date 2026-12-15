@@ -185,6 +185,10 @@ proportionally with word wrapping at 587 px (`mise_en_page.rs`: greedy,
 breaks only at spaces outside `<…>`, `<` and `>` take no width) or in a
 fixed 11-pixel cell like MS Gothic's half-width characters. Keyword
 rectangles grow with every character, so Latin keywords are clickable.
+Letters always sit on MS Gothic's baseline, whatever Japanese font the
+system provides, so that they line up with those rectangles; a hovered
+keyword is recoloured letter by letter
+([decisions.md](decisions.md#d21-fonts-on-android)).
 `--mesurer-texte` lays out the whole script without playing it and reports
 lines beyond the margin and pages over four lines.
 
