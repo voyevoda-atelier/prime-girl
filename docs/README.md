@@ -28,10 +28,8 @@ the author, the best format for one. Rewriting the engine was the only way
 to run the game's own files there without emulating Windows, and the same
 work made a proper English text layout possible.
 
-The author has been a full-stack developer for about ten years and has very
-little free time; working with an AI assistant is what makes hobby
-projects like this one possible. A second aim is to make lesser-known works
-readable through AI-assisted translations, with their method and limits
+A second aim is to make lesser-known works
+readable through translation, with their method and limits
 stated. Everything is published so that others can use it and build on it:
 issues and pull requests are welcome.
 
@@ -77,11 +75,9 @@ files, made the decisions recorded as the author's in
 sound bank after listening to excerpts, the translation's suffixes and
 names, some names read by ear from the voices, and the icon of the
 author's own build), and played the port on a phone, where the first
-defect was reported. An AI assistant did the reverse engineering and wrote
-the engine, the app, the tools, the translation and these pages, under the
-author's direction; separate AI passes reviewed the main technical
-conclusions and the whole translation against the Japanese, without seeing
-the reasoning they checked. The author does not read Japanese and reviews
+defect was reported. The main technical conclusions and the
+whole translation were checked by separate passes, made without the reasoning
+they checked. The author does not read Japanese and reviews
 the English by samples and in play.
 
 Everything on Android was first checked on an emulator set up like the

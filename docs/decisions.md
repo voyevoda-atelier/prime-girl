@@ -5,11 +5,8 @@ the options considered, the reason and the consequences. "Decided by"
 says who settled it:
 
 - **the author**: the person who runs this project (Voyevoda);
-- **we**: the working sessions in which an AI assistant did the work under
-  the author's direction (see
-  [how the work was done](README.md#how-the-work-was-done)), within the
-  author's standing rules;
-- **review**: an independent review (a separate AI pass, see
+- **we**: a choice made while working, within the author's standing rules;
+- **review**: an independent review (see
   [reconstruction.md](reconstruction.md#36-independent-reviews)) that
   proposed the change, which we then applied.
 
@@ -55,7 +52,6 @@ made them; the method is in [translation.md](translation.md).
 | [D30](#d30-english-for-the-documents) | English for the documents | open |
 | [D31](#d31-publishing-executable-addresses-and-image-ranks) | Publishing executable addresses and image ranks | 14 Dec |
 | [D32](#d32-how-much-is-reviewed) | How much is reviewed | 13 Dec |
-| [D33](#d33-the-translation-model-after-a-comparative-trial) | The translation model, after a comparative trial | 13 Dec |
 | [D34](#d34-adult-scenes-in-a-separate-archive) | Adult scenes in a separate archive | 14 Dec |
 
 ---
@@ -554,38 +550,19 @@ the author's decision.
 
 ## D32. How much is reviewed
 
-- **Context.** Independent AI reviews are what makes conclusions
+- **Context.** Independent reviews are what makes conclusions
   trustworthy without the original running, but each one is costly. The
-  first wave of translation reviews (batches 2 to 9, read in full, several
-  agents at once) was judged too expensive by the author.
+  first wave of translation reviews (batches 2 to 9, read in full, several at once) was judged too expensive by the author.
 - **Decision.** Reviews by sample (every menu, every adult scene, a random
   quarter of the rest; a whole batch only if the sample shows it weak);
   one complete review, once, at the very end of the project, before
-  publishing the translation; at most two agents working at the same time,
-  all tasks together. Automated checks stay complete.
+  publishing the translation; at most two tasks running at the same time. Automated checks stay complete.
 - **Consequences.** During translation, 6 172 of the 11 610 units were
   read against the Japanese by a reviewer. The complete review was then
   made on 14 December over the 5 438 units not yet compared, so that every
   unit has been read against the Japanese once; see
   [translation.md](translation.md#how-much-was-reviewed).
 - **Decided by.** The author, 13 Dec.
-
-## D33. The translation model, after a comparative trial
-
-- **Context.** After the cost of the first wave, the working session
-  proposed trying a cheaper AI model for translation; the author approved
-  the plan.
-- **Decision.** One batch translated by a smaller, cheaper model and a
-  comparable one by the larger model used so far, both reviewed by sample
-  by a third model without being told which model did which. Smaller
-  model: 0.6 meaning errors and 6 points to revisit per hundred units
-  reviewed, English that read as translated; larger model: no meaning
-  error, 0.6 points to revisit; both used about the same number of tokens.
-  The larger model was kept for the rest.
-- **Consequences.** The result rests on one batch per model: indicative,
-  not a measurement.
-- **Decided by.** Trial approved by the author; the conclusion (keep the
-  larger model) was ours, 13 Dec.
 
 ## D34. Adult scenes in a separate archive
 

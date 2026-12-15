@@ -61,7 +61,7 @@ compared with the original game, which this project has never run.
   and the adult scenes archive) is identical byte for byte to the one
   built from the private working files. Built without the archive, the
   script plays and lays out the same, with 1 480 units in Japanese.
-- Every unit compared with the Japanese at least once by an AI reviewer
+- Every unit compared with the Japanese at least once, never by a person
   ([translation.md](translation.md#how-much-was-reviewed)).
 
 **On screen and by ear (in the rewritten engine)**

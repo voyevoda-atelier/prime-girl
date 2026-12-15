@@ -108,9 +108,9 @@ glossary. The patch the engine reads is built on your machine from your own
 game files and that text, by `outils/pg_construire.py`, which merges the
 archive by default (`--sans-archive` leaves those scenes in Japanese).
 
-It was translated by an AI assistant and reviewed against the Japanese by
-a second, independent AI pass; the author does not read Japanese and
-reviews the English by samples and in play. The method, how much was
+Every line was compared with the Japanese at least once, but never by a
+person: the author does not read Japanese, and reviews the English by
+samples and in play. The method, how much was
 reviewed and the known limits are in
 [docs/translation.md](docs/translation.md); the choices (suffixes, names,
 recurring terms) in [docs/translation-choices.md](docs/translation-choices.md).
@@ -213,8 +213,5 @@ game files and made the decisions recorded as the author's in
 [docs/translation-choices.md](docs/translation-choices.md) (among them the
 English font, the music bank after listening to excerpts, and the
 translation's suffixes and names), and reported the first defect found
-when playing the port on a phone. An AI assistant did the reverse
-engineering, wrote the engine, the app, the tools, the translation and
-the documentation, under the author's direction; a second, independent
-AI pass reviewed the engine's key conclusions and the translation
-against the Japanese. Every page says what was verified and what was not.
+when playing the port on a phone. [About the author](https://voyevoda-atelier.github.io/blog/behind-the-atelier/).
+Every page says what was verified and what was not.

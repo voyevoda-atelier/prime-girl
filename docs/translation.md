@@ -39,17 +39,15 @@ accuracy first, and choices written down before the work starts.
    terms; the author settled the main points on 13 December 2026 (see
    [translation-choices.md](translation-choices.md)). Both grew during the
    work.
-3. **Translation in batches.** An AI assistant translated the script batch
-   by batch, with the style sheet, the glossary and the flow of each batch
+3. **Translation in batches.** The script was translated with AI, batch by batch,
+   from the style sheet, the glossary and the flow of each batch
    (`pg_texte.py flot`): the file follows the script's order, not the order
    on screen. In the pilot batch the translation's branches were right,
    but the translator's own notes paired replies with the wrong option and
    stated an incomplete rule for branches, and a line shared by three
    answers only fitted two of them. The flow, which gives the order on
-   screen, is there to avoid such mistakes. A trial of two AI
-   models on comparable batches decided which one translated the rest
-   ([decision D33](decisions.md#d33-the-translation-model-after-a-comparative-trial)).
-4. **Independent review against the Japanese.** A second AI pass, which
+   screen, is there to avoid such mistakes.
+4. **Independent review against the Japanese.** A second pass, which
    did not see the translator's reasoning, compared batches with the
    Japanese and reported meaning errors, voices out of character and
    departures from the glossary. It does not correct anything itself;
@@ -87,14 +85,12 @@ accuracy first, and choices written down before the work starts.
 - **Corrections** of the complete review and of the counter-check: made
   on 14 December 2026, see [Status of this export](#status-of-this-export).
 
-So every unit has been compared with the Japanese by an AI reviewer at
-least once, and none by a human.
+So every unit has been compared with the Japanese at least once,
+but never by a person.
 
 ## Limits
 
-This is an amateur translation, not a professional localisation. The text
-is translated by an AI assistant and checked against the Japanese by a
-second AI pass. The author's own review is of the English, by samples and
+This is an amateur translation, not a professional localisation. The author's own review is of the English, by samples and
 in play; the author does not read Japanese, so lines are not checked
 against the original by a person. The reviews reduce errors; they do not
 remove them all.

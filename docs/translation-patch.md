@@ -2,7 +2,7 @@
 
 How the text is taken out of the script, how a translation goes back in
 without breaking anything, and how the patch is assembled and applied.
-How the translation itself was done (method, AI use, review) is in
+How the translation itself was done (method, review) is in
 [translation.md](translation.md), the choices in
 [translation-choices.md](translation-choices.md), and the files of the
 published translation in [../translation/README.md](../translation/README.md).

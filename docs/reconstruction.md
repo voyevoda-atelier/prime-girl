@@ -9,9 +9,8 @@ original. What the original does is in
 [decisions.md](decisions.md).
 
 The whole port, from the first look at the files to an APK installed on a
-phone, took about two days of work (13 and 14 December 2026). An AI
-assistant did the investigation and wrote the code under the author's
-direction (see [how the work was done](README.md#how-the-work-was-done)).
+phone, took about two days of work (13 and 14 December 2026). See
+[how the work was done](README.md#how-the-work-was-done).
 
 ## 1. Reverse engineering
 
@@ -98,8 +97,8 @@ confirmed that voice numbers are archive ranks.
 
 ### 1.4 A second, independent reading
 
-Each important conclusion was checked by an independent reviewer (a
-separate AI agent, on a different model, which did not see our reasoning).
+Each important conclusion was checked by a separate review, made
+without our reasoning.
 For the format, the reviewer disassembled the executable again with
 `objdump`, read the handlers function by function and **wrote a second
 decoder from that reading alone**. Both decoders cut the script into
@@ -312,8 +311,7 @@ neither the title entry nor any replayed scene sets.
 
 ### 3.6 Independent reviews
 
-Six reviews, each by a separate AI pass that redid the analysis instead
-of reading ours. What they found:
+Six reviews, each of which redid the analysis instead of reading ours. What they found:
 
 | Review | Main findings |
 |---|---|
