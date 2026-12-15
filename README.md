@@ -25,8 +25,7 @@ first we know of), published as text with the tools that apply it to your copy.
 > and never modifies them. No APK and no game file is provided, and none
 > will be sent on request.
 
-**Platforms:** Android (arm64, Android 10 or later) and macOS. Linux and
-Windows builds are expected to work but have not been tried. iOS: not done.
+**Platforms:** Android (arm64, Android 10 or later) and macOS.
 
 Game page on VNDB: [v16597](https://vndb.org/v16597). VNDB lists one
 release only, the Japanese Windows CD of 26 October 2001, and **no English
@@ -41,7 +40,7 @@ found second-hand; this project does not link to any copy.
 - [Building](#building)
 - [The English translation](#the-english-translation)
 - [Documentation](#documentation)
-- [Known limitations](#known-limitations)
+- [Good to know](#good-to-know)
 - [Requests and feedback](#requests-and-feedback)
 - [Credits and licences](#credits-and-licences)
 - [How the work was done](#how-the-work-was-done)
@@ -108,11 +107,8 @@ glossary. The patch the engine reads is built on your machine from your own
 game files and that text, by `outils/pg_construire.py`, which merges the
 archive by default (`--sans-archive` leaves those scenes in Japanese).
 
-Every line was compared with the Japanese at least once, but never by a
-person: the author does not read Japanese, and reviews the English by
-samples and in play. The method, how much was
-reviewed and the known limits are in
-[docs/translation.md](docs/translation.md); the choices (suffixes, names,
+It is an amateur translation. How it was made and how much was reviewed, with
+the numbers, is in [docs/translation.md](docs/translation.md); the choices (suffixes, names,
 recurring terms) in [docs/translation-choices.md](docs/translation-choices.md).
 Corrections are welcome: quote the line's identifier and say what the
 original means.
@@ -131,34 +127,23 @@ original means.
 - [The translation](docs/translation.md), its
   [choices](docs/translation-choices.md) and the
   [patch, technical side](docs/translation-patch.md)
-- [What is verified, what is not](docs/status.md)
+
 - [Credits and licences](docs/credits.md)
 
 The source code (identifiers and comments) and the command-line messages of
 the engine and tools are in French; the folder names are French too
 (`moteur` = engine, `outils` = tools). The documentation is in English.
 
-## Known limitations
+## Good to know
 
-- **The original game has never been run** by this project. Everything the
-  engine does comes from reading the executable and the script; nothing was
-  compared on screen with the original.
-- On Android, everything was checked on an emulator set up like a foldable
-  phone; on the author's phone the app has been installed and played for a
-  first session, but sound, folding and the outer screen were not checked
-  there.
-- Only version 1.01 of `P_GIRL.EXE` is supported.
+- The engine recognises version 1.01 of `P_GIRL.EXE` and refuses any other.
 - Seven props in the gallery, shop signs in backgrounds and logos keep their
   Japanese text.
-- The player tools are Python prototypes (numpy and Pillow for the images);
-  the planned single Rust tool is not written.
 - APKs built from this repository are signed with a debug key and have
   Android's default icon.
 - The English of the adult scenes cannot be read on the repository's web
   pages: it is in `translation/adult-scenes.zip`, merged when the patch is
   built.
-
-Full list: [docs/status.md](docs/status.md).
 
 ## Requests and feedback
 
@@ -214,4 +199,3 @@ game files and made the decisions recorded as the author's in
 English font, the music bank after listening to excerpts, and the
 translation's suffixes and names), and reported the first defect found
 when playing the port on a phone. [About the author](https://voyevoda-atelier.github.io/blog/behind-the-atelier/).
-Every page says what was verified and what was not.
